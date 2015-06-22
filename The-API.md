@@ -87,10 +87,10 @@ After a change of the address is made, a reboot of the Arduino is necessary to a
 If the IP-address was changed to a unreachable IP-range by mistake, a 0 has to be wirtten in the EEPROM memory address 4.  
 We suggest to create a extra sketch like this:  
 
-`#include <EEPROM.h>`
+`#include <EEPROM.h>
 
-`void setup(){`
-`EEPROM.write(4,0);`
-`}`
+`void setup(){
+EEPROM.write(4,0);
+}
 
-`void loop(){}`
+void loop(){}`
