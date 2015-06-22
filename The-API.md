@@ -89,7 +89,7 @@ We suggest to create a extra sketch like this:
 
 `#include <EEPROM.h>
 
-`void setup(){
+void setup(){
 EEPROM.write(4,0);
 }
 
