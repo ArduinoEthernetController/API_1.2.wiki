@@ -6,6 +6,7 @@ Simply add your Arduino to your control, insert the commands and you are ready t
 
 
 # Commands
+There are two ways of adding commands to the app. You can create them manually or receive them directly from the Arduino. The Pro version allows you to receive all the commands you have set up in your Arduino directly so you don't have to set them all up by hand, plus, if you are using AEC on more than one device or need to reset your iDevice for some reason you can just insert the commands again with one tap. 
 
 Right now we implemented 4 elements
 * **Button**
@@ -36,7 +37,7 @@ _**Feedback**_
 
 # Add a device
 
-You can add a new device on two different ways. You ether search for your Arduino or type in your information manually.
+You can add a new device on two different ways. You ether search for your Arduino with the network search or type in your information manually.
 
 # The widget
 
