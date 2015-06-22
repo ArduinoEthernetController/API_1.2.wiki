@@ -36,6 +36,11 @@ _**Feedback**_
 
 # Add a device
 
+You can add a new device on two different ways. You ether search for your Arduino or type in your information manually.
+
 # The widget
 
+The widget allows you to use in-app commands within your notification-center. Just select `Edit`, select the command you want to be added to the widget and enable the switch `On widget` or do this while creating a new command.
+
 # Settings
+You can change the widgets behavior to use a dropdown menu or to always display all content.
